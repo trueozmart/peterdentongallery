@@ -460,17 +460,6 @@ section { padding: 4rem 1.25rem; scroll-margin-top: 68px; }
 .faq-item h3 { font-family: var(--font-display); font-size: 1.05rem; margin-bottom: .5rem; color: var(--primary); }
 .faq-item p { color: var(--muted); line-height: 1.65; margin: 0; }
 
-/* ============ NEWS BANNER - fixed gold strip above the header ============ */
-#news { position: fixed; top: 0; left: 0; right: 0; z-index: 101; height: 40px; background: var(--accent); color: var(--primary); display: flex; align-items: center; justify-content: center; gap: .8rem; padding: 0 1rem; font-size: .8rem; font-weight: 600; line-height: 1.2; }
-#news b { font-weight: 800; letter-spacing: .06em; text-transform: uppercase; font-size: .7rem; }
-#news .news-long { display: none; }
-#news a { flex-shrink: 0; background: var(--primary); color: #fff; border-radius: 999px; padding: .32rem .85rem; font-size: .74rem; font-weight: 700; transition: background .2s; }
-#news a:hover { background: var(--primary-soft); }
-@media(min-width:768px) { #news { font-size: .86rem; } #news .news-long { display: inline; } #news .news-short { display: none; } }
-#header { top: 40px; }
-section { scroll-margin-top: 108px; }
-@media(min-width:768px) { section { scroll-margin-top: 118px; } }
-.hero-content { padding-top: 7.5rem; }
 /* Second featured print sits below the first, image on the right on desktop */
 .feat-grid + .feat-grid { margin-top: 4.5rem; padding-top: 4.5rem; border-top: 1px solid rgba(255,255,255,.1); }
 @media(min-width:900px) { .feat-grid.flip { grid-template-columns: 1fr 1.05fr; } .feat-grid.flip .feat-img { order: 2; } }
@@ -490,7 +479,6 @@ section { scroll-margin-top: 108px; }
 </head>
 <body>
 
-<div id="news" role="region" aria-label="Black Friday sale"><span><b>Black Friday Sale</b>&nbsp; <span class="news-long">25% off prints and 10% off framed prints in stock.</span><span class="news-short">25% off prints, 10% off framed.</span></span><a href="mailto:peterdentonphotos@gmail.com?subject=Black%20Friday%20print%20enquiry">Enquire now</a></div>
 <header id="header">
   <div id="progress"></div>
   <div class="header-inner">

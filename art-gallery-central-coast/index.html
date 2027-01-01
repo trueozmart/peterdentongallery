@@ -779,32 +779,5 @@ section { scroll-margin-top: 108px; }
 document.addEventListener('contextmenu',function(e){if(e.target.closest('img,figure,#hero,.hero')){e.preventDefault();}});
 document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG'){e.preventDefault();}});
 </script>
-<!-- view counter: start -->
-<script>
-(function () {
-  try {
-    if (location.hostname.replace(/^www\./, '') !== 'peterdentongallery.com.au' || navigator.webdriver) return;
-    var off = false;
-    try {
-      off = localStorage.getItem('cp-skip') === '1';
-      if (location.hash === '#toggle-count') {
-        off = !off;
-        if (off) localStorage.setItem('cp-skip', '1'); else localStorage.removeItem('cp-skip');
-        alert(off ? 'Done. Your own views are not counted in this browser.' : 'Counting is back on in this browser.');
-      }
-    } catch (e) {}
-    if (off) return;
-    var seen = 0, t = setInterval(function () {
-      try {
-        if (document.visibilityState === 'visible') seen++;
-        if (seen < 3) return;
-        clearInterval(t);
-        if (navigator.sendBeacon) navigator.sendBeacon('https://admin.corepages.com.au/api/opened', 'site');
-      } catch (e) { clearInterval(t); }
-    }, 1000);
-  } catch (e) {}
-})();
-</script>
-<!-- view counter: end -->
 </body>
 </html>
